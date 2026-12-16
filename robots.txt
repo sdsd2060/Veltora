@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sdsd2060.github.io/Veltora/sitemap.xml
+Sitemap: https://veltora.it.com/sitemap.xml
